@@ -8,6 +8,12 @@
  "повтор_минут": 120,
  "шаги": [
   {
+   "ид": "ПОЧТА-А",
+   "последняя": "2026-11-27T01:14+0300",
+   "тревога_после": "2026-11-27T01:54+0300",
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqt3NJvvLTR11hCLbCNQRD233"
+  },
+  {
    "ид": "ЗЧ-1",
    "последняя": "2026-11-27T08:01+0300",
    "тревога_после": "2026-11-27T08:41+0300",
@@ -18,12 +24,6 @@
    "последняя": "2026-11-27T08:13+0300",
    "тревога_после": "2026-11-27T08:53+0300",
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtUAkk9DmcJKNDSSemxjVAPb"
-  },
-  {
-   "ид": "УЗ-В2",
-   "последняя": "2026-11-27T08:22+0300",
-   "тревога_после": "2026-11-27T10:32+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtEKFs4qS7HHciFwmfKuwuan"
   },
   {
    "ид": "ВЗ-2",
@@ -74,10 +74,10 @@
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqt9jgkWeXoYbEsBKqDckjmXU"
   },
   {
-   "ид": "ПОЧТА-А",
+   "ид": "УЗ-В2",
    "последняя": "2026-11-29T00:02+0300",
    "тревога_после": "2026-11-29T00:42+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqt3NJvvLTR11hCLbCNQRD233"
+   "ссылка": ""
   }
  ],
  "срочно": [],
