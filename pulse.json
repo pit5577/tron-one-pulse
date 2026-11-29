@@ -1,5 +1,5 @@
 {
- "t": "2026-11-29T20:37+0300",
+ "t": "2026-11-29T20:38+0300",
  "версия": 1,
  "тихие_часы": [
   22,
@@ -9,21 +9,21 @@
  "шаги": [
   {
    "ид": "ИС-5.2",
-   "последняя": "2026-11-29T20:31+0300",
-   "тревога_после": "2026-11-29T21:11+0300",
+   "последняя": "2026-11-29T20:37+0300",
+   "тревога_после": "2026-11-29T21:17+0300",
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqt3h5MNMMmkP2ub1m7YYTkQV"
-  },
-  {
-   "ид": "УЗ-П2",
-   "последняя": "2026-11-29T20:34+0300",
-   "тревога_после": "2026-11-29T21:14+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqt2wzvVyYsGFgTfiBEA5yyEB"
   },
   {
    "ид": "ИС-7.2",
    "последняя": "2026-11-29T20:37+0300",
    "тревога_после": "2026-11-29T21:17+0300",
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtNFtfPEPgKe7VsQbGiwJzu3"
+  },
+  {
+   "ид": "УЗ-П2",
+   "последняя": "2026-11-29T20:38+0300",
+   "тревога_после": "2026-11-29T21:18+0300",
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqt2wzvVyYsGFgTfiBEA5yyEB"
   }
  ],
  "срочно": [],
@@ -43,7 +43,7 @@
   "2026-11-29": 5,
   "2026-11-28": 0
  },
- "готово_pct": 56.3,
+ "готово_pct": 56.6,
  "прогноз": "2026-12-17",
  "сегодня": [
   "Зарядка узла: подпись на TRX не дает зарядку USDT"
