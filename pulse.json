@@ -8,10 +8,10 @@
  "повтор_минут": 120,
  "шаги": [
   {
-   "ид": "И-2",
+   "ид": "ИС-4.2",
    "последняя": "2026-11-30T07:49+0300",
    "тревога_после": "2026-11-30T08:29+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtGTZtVrhotGodSScDmVGNpZ"
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtLN5TsqQBjwRYDKqdqEJyDt"
   }
  ],
  "срочно": [],
@@ -31,5 +31,7 @@
   "2026-11-30": 0,
   "2026-11-29": 7
  },
- "утро_ошибка_pct": "[Errno 5] Input/output error"
+ "готово_pct": 56.8,
+ "прогноз": "2026-12-17",
+ "сегодня": []
 }
