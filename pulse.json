@@ -24,12 +24,6 @@
    "последняя": "2026-12-01T06:35+0300",
    "тревога_после": "2026-12-01T07:15+0300",
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqt951PjbMVwJwCMdc95B2Dx1"
-  },
-  {
-   "ид": "СТР-1",
-   "последняя": "2026-12-01T06:36+0300",
-   "тревога_после": "2026-12-01T07:16+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqt5ZHspiPzV8WyRwvmju7hk2"
   }
  ],
  "срочно": [],
@@ -53,7 +47,5 @@
  },
  "готово_pct": 58.0,
  "прогноз": "2026-12-18",
- "сегодня": [
-  "Правки страницы входят в ствол по порядку, у слияния один…"
- ]
+ "сегодня": []
 }
