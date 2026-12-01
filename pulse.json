@@ -1,5 +1,5 @@
 {
- "t": "2026-12-01T16:39+0300",
+ "t": "2026-12-01T16:41+0300",
  "версия": 1,
  "тихие_часы": [
   22,
@@ -30,6 +30,12 @@
    "последняя": "2026-12-01T16:39+0300",
    "тревога_после": "2026-12-01T17:19+0300",
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtBaqDi8D3FmDRCPi7eyKKPx"
+  },
+  {
+   "ид": "ИС-4.3",
+   "последняя": "2026-12-01T16:41+0300",
+   "тревога_после": "2026-12-01T17:21+0300",
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtDcAJ4Q17fGWU5TnTrxgQHy"
   }
  ],
  "срочно": [],
