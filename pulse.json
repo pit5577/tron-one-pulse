@@ -26,10 +26,10 @@
    "ссылка": ""
   },
   {
-   "ид": "ИС-СП1",
-   "последняя": "2026-12-02T07:47+0300",
-   "тревога_после": "2026-12-02T08:27+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqt7cewU6ybBhzH4kVDp9tJ7c"
+   "ид": "ИС-4.3",
+   "последняя": "2026-12-02T07:46+0300",
+   "тревога_после": "2026-12-02T08:26+0300",
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtDcAJ4Q17fGWU5TnTrxgQHy"
   },
   {
    "ид": "ДЭ-5",
@@ -38,10 +38,10 @@
    "ссылка": ""
   },
   {
-   "ид": "ИС-4.3",
+   "ид": "ИС-СП1",
    "последняя": "2026-12-02T08:16+0300",
    "тревога_после": "2026-12-02T08:56+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtDcAJ4Q17fGWU5TnTrxgQHy"
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqt7cewU6ybBhzH4kVDp9tJ7c"
   }
  ],
  "срочно": [],
