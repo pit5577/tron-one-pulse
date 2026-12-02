@@ -8,10 +8,10 @@
  "повтор_минут": 120,
  "шаги": [
   {
-   "ид": "ИС-5.6",
-   "последняя": "2026-12-02T15:43+0300",
-   "тревога_после": "2026-12-02T16:23+0300",
-   "ссылка": ""
+   "ид": "ИС-4.3",
+   "последняя": "2026-12-02T16:10+0300",
+   "тревога_после": "2026-12-02T16:50+0300",
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtDcAJ4Q17fGWU5TnTrxgQHy"
   },
   {
    "ид": "ИС-5.2",
@@ -26,10 +26,10 @@
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtBNoWKrkYYCVySwE1uq3558"
   },
   {
-   "ид": "ИС-4.3",
+   "ид": "ИС-5.6",
    "последняя": "2026-12-02T19:40+0300",
-   "тревога_после": "2026-12-02T20:50+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtDcAJ4Q17fGWU5TnTrxgQHy"
+   "тревога_после": "2026-12-02T21:50+0300",
+   "ссылка": ""
   }
  ],
  "срочно": [],
