@@ -1,5 +1,5 @@
 {
- "t": "2026-12-08T04:31+0300",
+ "t": "2026-12-08T04:34+0300",
  "версия": 1,
  "тихие_часы": [
   22,
@@ -32,16 +32,16 @@
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtGgJqLxAvVMVZZMGxcfX646"
   },
   {
-   "ид": "3.3",
-   "последняя": "2026-12-08T04:29+0300",
-   "тревога_после": "2026-12-08T05:09+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtYJn5hj8D23386DpWaQg4qp"
-  },
-  {
    "ид": "РЕЖ-7",
    "последняя": "2026-12-08T04:30+0300",
    "тревога_после": "2026-12-08T05:10+0300",
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtLaa997ehHcVn1oVShJ5nFv"
+  },
+  {
+   "ид": "3.3",
+   "последняя": "2026-12-08T04:34+0300",
+   "тревога_после": "2026-12-08T05:14+0300",
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtYJn5hj8D23386DpWaQg4qp"
   }
  ],
  "срочно": [],
