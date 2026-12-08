@@ -42,6 +42,12 @@
    "последняя": "2026-12-08T04:25+0300",
    "тревога_после": "2026-12-08T05:05+0300",
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtGgJqLxAvVMVZZMGxcfX646"
+  },
+  {
+   "ид": "3.3",
+   "последняя": "2026-12-08T04:28+0300",
+   "тревога_после": "2026-12-08T05:08+0300",
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtYJn5hj8D23386DpWaQg4qp"
   }
  ],
  "срочно": [],
@@ -69,6 +75,7 @@
  "прогноз": "2026-12-25",
  "сегодня": [
   "Проверка: кошелек на телефоне ждет ответа нашего узла и не…",
+  "Проверка денег для спора адреса подписью",
   "Узел: журнал принятых переводов на диске"
  ]
 }
