@@ -1,5 +1,5 @@
 {
- "t": "2026-12-08T04:30+0300",
+ "t": "2026-12-08T04:31+0300",
  "версия": 1,
  "тихие_часы": [
   22,
@@ -36,12 +36,6 @@
    "последняя": "2026-12-08T04:29+0300",
    "тревога_после": "2026-12-08T05:09+0300",
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtYJn5hj8D23386DpWaQg4qp"
-  },
-  {
-   "ид": "РЕЖ-4",
-   "последняя": "2026-12-08T04:29+0300",
-   "тревога_после": "2026-12-08T05:09+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtJdzVjnCYqRn4FhJAxJpUXx"
   },
   {
    "ид": "РЕЖ-7",
