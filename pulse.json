@@ -36,6 +36,18 @@
    "последняя": "2026-12-08T06:12+0300",
    "тревога_после": "2026-12-08T06:52+0300",
    "ссылка": ""
+  },
+  {
+   "ид": "ЛСР-1",
+   "последняя": "2026-12-08T06:15+0300",
+   "тревога_после": "2026-12-08T06:55+0300",
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtE7iiz3uVpKLa7RtbrV6Vfq"
+  },
+  {
+   "ид": "ГР-4",
+   "последняя": "2026-12-08T06:15+0300",
+   "тревога_после": "2026-12-08T06:55+0300",
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtTmzfqfoofFTv1gis6ZEPmC"
   }
  ],
  "срочно": [],
