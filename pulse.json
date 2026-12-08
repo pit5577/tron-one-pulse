@@ -30,12 +30,6 @@
    "последняя": "2026-12-08T04:37+0300",
    "тревога_после": "2026-12-08T05:17+0300",
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtYJn5hj8D23386DpWaQg4qp"
-  },
-  {
-   "ид": "РЕЖ-7",
-   "последняя": "2026-12-08T04:41+0300",
-   "тревога_после": "2026-12-08T05:21+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtLaa997ehHcVn1oVShJ5nFv"
   }
  ],
  "срочно": [],
@@ -58,7 +52,7 @@
   ]
  },
  "сделано_всего": {
-  "2026-12-08": 6,
+  "2026-12-08": 7,
   "2026-12-07": 11
  },
  "готово_pct": 61.8,
