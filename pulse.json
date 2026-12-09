@@ -44,16 +44,16 @@
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtTdXSdQqUTCGFwXfHwTwYmF"
   },
   {
+   "ид": "ДОВОЗ-2",
+   "последняя": "2026-12-09T05:46+0300",
+   "тревога_после": "2026-12-09T06:26+0300",
+   "ссылка": ""
+  },
+  {
    "ид": "УЗ-В2",
    "последняя": "2026-12-09T06:11+0300",
    "тревога_после": "2026-12-09T06:51+0300",
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtFty8vkCDap7hzQJ5ruGWza"
-  },
-  {
-   "ид": "СБ-5",
-   "последняя": "2026-12-09T06:12+0300",
-   "тревога_после": "2026-12-09T06:52+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtJmrWhJPCP7oMJDi7BDhRk4"
   },
   {
    "ид": "5.2",
@@ -62,10 +62,10 @@
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtK2vSj6BjGRrLUtewAEeoFp"
   },
   {
-   "ид": "ДОВОЗ-2",
+   "ид": "СБ-5",
    "последняя": "2026-12-09T06:16+0300",
    "тревога_после": "2026-12-09T06:56+0300",
-   "ссылка": ""
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtJmrWhJPCP7oMJDi7BDhRk4"
   }
  ],
  "срочно": [],
