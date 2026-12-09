@@ -1,5 +1,5 @@
 {
- "t": "2026-12-09T05:53+0300",
+ "t": "2026-12-09T05:54+0300",
  "версия": 1,
  "тихие_часы": [
   22,
@@ -50,12 +50,6 @@
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtTdXSdQqUTCGFwXfHwTwYmF"
   },
   {
-   "ид": "ДОВОЗ-1",
-   "последняя": "2026-12-09T05:36+0300",
-   "тревога_после": "2026-12-09T06:16+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtQzXJt5n9SsiWg6xySVyxtR"
-  },
-  {
    "ид": "ДОВОЗ-2",
    "последняя": "2026-12-09T05:46+0300",
    "тревога_после": "2026-12-09T06:26+0300",
@@ -96,6 +90,12 @@
    "последняя": "2026-12-09T05:53+0300",
    "тревога_после": "2026-12-09T06:33+0300",
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtMA99rMoKp5JbxQsWK58bsg"
+  },
+  {
+   "ид": "ДОВОЗ-1",
+   "последняя": "2026-12-09T05:54+0300",
+   "тревога_после": "2026-12-09T06:34+0300",
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtQzXJt5n9SsiWg6xySVyxtR"
   }
  ],
  "срочно": [],
@@ -118,7 +118,7 @@
   "2026-12-09": 2,
   "2026-12-08": 18
  },
- "готово_pct": 62.9,
+ "готово_pct": 63.0,
  "прогноз": "2026-12-26",
  "сегодня": [
   "Страж: ночной дозор упал на 429 TronGrid",
