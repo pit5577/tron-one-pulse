@@ -8,22 +8,16 @@
  "повтор_минут": 120,
  "шаги": [
   {
-   "ид": "ПБ-1",
-   "последняя": "2026-12-09T15:47+0300",
-   "тревога_после": "2026-12-09T16:27+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtRsFCiLnf5eSvvp2aKPLgpV"
-  },
-  {
    "ид": "УЗ-В2",
    "последняя": "2026-12-10T05:42+0300",
    "тревога_после": "2026-12-10T07:52+0300",
    "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtNHJGzbeUBtMD1SabHDNdka"
   },
   {
-   "ид": "ФЕЙБЛ-ЗАМОК-1",
+   "ид": "ПБ-1",
    "последняя": "2026-12-11T07:39+0300",
    "тревога_после": "2026-12-11T08:19+0300",
-   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqt5uJujZ8Mnv7XTJ17EAXxxG"
+   "ссылка": "https://claude.ai/code/project/chan_01SpQdGhWkDqgheSSzwVuoqt?thread=cmsg_01SpQdGhWkDqgheSSzwVuoqtRsFCiLnf5eSvvp2aKPLgpV"
   }
  ],
  "срочно": [],
@@ -31,13 +25,15 @@
  "запущено": false,
  "сделано": {
   "2026-12-11": [],
-  "2026-12-10": []
+  "2026-12-10": [
+   "Сколько контекста у координатора и кто решает, когда его сбрасывать"
+  ]
  },
  "сделано_всего": {
   "2026-12-11": 0,
-  "2026-12-10": 0
+  "2026-12-10": 1
  },
- "готово_pct": 64.3,
+ "готово_pct": 64.2,
  "прогноз": "2026-12-28",
  "сегодня": [
   "Разрешить еще одну проверку денег для починки двойной…",
